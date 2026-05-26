@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local experiment outputs
+outputs/*
+curves/*
+videos/*
+
+# Keep output folders visible in the repo
+!outputs/.gitkeep
+!curves/.gitkeep
+!videos/.gitkeep
+
+# Model checkpoints and heavy binaries
+*.zip
+*.pt
+*.pth
+*.pkl
+*.ckpt
+
+# Logs and monitor files
+*.log
+*.monitor.csv
+
+# Large media
+*.mp4
+*.avi
+*.gif
+
+# Temporary files
+tmp/
+temp/

@@ -1,0 +1,46 @@
+{
+  "project_name": "safe-td3-highway-driving",
+  "environment": {
+    "id": "highway-fast-v0",
+    "lanes_count": 4,
+    "vehicles_count": 30,
+    "episode_duration": 60,
+    "policy_frequency": 5,
+    "simulation_frequency": 15,
+    "vehicles_in_observation": 5
+  },
+  "training": {
+    "seed": 42,
+    "total_timesteps_per_model": 150000,
+    "eval_frequency": 10000,
+    "training_eval_episodes": 5,
+    "final_eval_episodes": 10,
+    "traffic_densities": [
+      20,
+      30,
+      40
+    ]
+  },
+  "models": [
+    {
+      "model_name": "TD3_safety_aware",
+      "algorithm": "td3",
+      "use_safety_reward": true
+    },
+    {
+      "model_name": "FastTD3_style_safety_aware",
+      "algorithm": "fasttd3_style",
+      "use_safety_reward": true
+    },
+    {
+      "model_name": "TD3_baseline",
+      "algorithm": "td3",
+      "use_safety_reward": false
+    },
+    {
+      "model_name": "FastTD3_style_baseline",
+      "algorithm": "fasttd3_style",
+      "use_safety_reward": false
+    }
+  ]
+}

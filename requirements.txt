@@ -1,0 +1,9 @@
+highway-env
+stable-baselines3[extra]
+gymnasium
+torch
+numpy
+pandas
+matplotlib
+imageio
+tqdm
