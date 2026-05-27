@@ -15,12 +15,16 @@ Thumbs.db
 
 # Local experiment outputs
 outputs/*
-curves/*
-videos/*
-
-# Keep output folders visible in the repo
 !outputs/.gitkeep
+
+# Track result figures
+curves/*
 !curves/.gitkeep
+!curves/*.jpg
+!curves/*.png
+
+# Videos are ignored by default because they can be large
+videos/*
 !videos/.gitkeep
 
 # Model checkpoints and heavy binaries
